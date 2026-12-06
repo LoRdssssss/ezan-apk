@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "locationId": "londra",
+  "sourceUrl": "https://namazvakitleri.diyanet.gov.tr/tr-TR/14096/londra-namaz-vakitleri",
+  "accessedAt": "2026-12-06T22:02:18Z",
+  "collectionMethod": "Official public page table, fetched directly from Diyanet HTML; no authenticated API.",
+  "usage": "test-reference-only",
+  "permissionBasis": "research/01_PLAN_CHANGES.md item 11; no application redistribution permission asserted",
+  "rows": [
+    {
+      "date": "2026-06-01",
+      "times": {
+        "fajr": "03:11",
+        "sunrise": "04:42",
+        "dhuhr": "13:03",
+        "asr": "17:22",
+        "maghrib": "21:14",
+        "isha": "22:35"
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "times": {
+        "fajr": "03:11",
+        "sunrise": "04:41",
+        "dhuhr": "13:03",
+        "asr": "17:22",
+        "maghrib": "21:15",
+        "isha": "22:36"
+      }
+    },
+    {
+      "date": "2026-06-03",
+      "times": {
+        "fajr": "03:10",
+        "sunrise": "04:41",
+        "dhuhr": "13:04",
+        "asr": "17:23",
+        "maghrib": "21:17",
+        "isha": "22:37"
+      }
+    },
+    {
+      "date": "2026-06-04",
+      "times": {
+        "fajr": "03:10",
+        "sunrise": "04:40",
+        "dhuhr": "13:04",
+        "asr": "17:23",
+        "maghrib": "21:18",
+        "isha": "22:38"
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "times": {
+        "fajr": "03:10",
+        "sunrise": "04:39",
+        "dhuhr": "13:04",
+        "asr": "17:24",
+        "maghrib": "21:19",
+        "isha": "22:38"
+      }
+    },
+    {
+      "date": "2026-06-06",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:39",
+        "dhuhr": "13:04",
+        "asr": "17:24",
+        "maghrib": "21:19",
+        "isha": "22:39"
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:38",
+        "dhuhr": "13:04",
+        "asr": "17:24",
+        "maghrib": "21:20",
+        "isha": "22:40"
+      }
+    },
+    {
+      "date": "2026-06-08",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:38",
+        "dhuhr": "13:04",
+        "asr": "17:25",
+        "maghrib": "21:21",
+        "isha": "22:40"
+      }
+    },
+    {
+      "date": "2026-06-09",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:37",
+        "dhuhr": "13:05",
+        "asr": "17:25",
+        "maghrib": "21:22",
+        "isha": "22:41"
+      }
+    },
+    {
+      "date": "2026-06-10",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:37",
+        "dhuhr": "13:05",
+        "asr": "17:26",
+        "maghrib": "21:23",
+        "isha": "22:41"
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:05",
+        "asr": "17:26",
+        "maghrib": "21:24",
+        "isha": "22:42"
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:05",
+        "asr": "17:26",
+        "maghrib": "21:24",
+        "isha": "22:42"
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:05",
+        "asr": "17:27",
+        "maghrib": "21:25",
+        "isha": "22:43"
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:06",
+        "asr": "17:27",
+        "maghrib": "21:26",
+        "isha": "22:43"
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:06",
+        "asr": "17:27",
+        "maghrib": "21:26",
+        "isha": "22:44"
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:06",
+        "asr": "17:28",
+        "maghrib": "21:27",
+        "isha": "22:44"
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:06",
+        "asr": "17:28",
+        "maghrib": "21:27",
+        "isha": "22:45"
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "times": {
+        "fajr": "03:08",
+        "sunrise": "04:36",
+        "dhuhr": "13:06",
+        "asr": "17:28",
+        "maghrib": "21:27",
+        "isha": "22:45"
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:36",
+        "dhuhr": "13:07",
+        "asr": "17:29",
+        "maghrib": "21:28",
+        "isha": "22:45"
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:36",
+        "dhuhr": "13:07",
+        "asr": "17:29",
+        "maghrib": "21:28",
+        "isha": "22:45"
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:36",
+        "dhuhr": "13:07",
+        "asr": "17:29",
+        "maghrib": "21:28",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:36",
+        "dhuhr": "13:07",
+        "asr": "17:29",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "times": {
+        "fajr": "03:09",
+        "sunrise": "04:36",
+        "dhuhr": "13:08",
+        "asr": "17:29",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "times": {
+        "fajr": "03:10",
+        "sunrise": "04:37",
+        "dhuhr": "13:08",
+        "asr": "17:30",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "times": {
+        "fajr": "03:10",
+        "sunrise": "04:37",
+        "dhuhr": "13:08",
+        "asr": "17:30",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "times": {
+        "fajr": "03:10",
+        "sunrise": "04:38",
+        "dhuhr": "13:08",
+        "asr": "17:30",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "times": {
+        "fajr": "03:11",
+        "sunrise": "04:38",
+        "dhuhr": "13:08",
+        "asr": "17:30",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "times": {
+        "fajr": "03:11",
+        "sunrise": "04:39",
+        "dhuhr": "13:09",
+        "asr": "17:30",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-29",
+      "times": {
+        "fajr": "03:12",
+        "sunrise": "04:39",
+        "dhuhr": "13:09",
+        "asr": "17:30",
+        "maghrib": "21:29",
+        "isha": "22:46"
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "times": {
+        "fajr": "03:12",
+        "sunrise": "04:40",
+        "dhuhr": "13:09",
+        "asr": "17:30",
+        "maghrib": "21:28",
+        "isha": "22:46"
+      }
+    }
+  ]
+}

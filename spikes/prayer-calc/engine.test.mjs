@@ -117,10 +117,16 @@ test('Asr shadow rule and twilight angles affect only intended events', () => {
 test('rounding directions bound each event to at most one minute', () => {
   const down = calc('2026-11-01', istanbul, { rounding: 'down' });
   const up = calc('2026-11-01', istanbul, { rounding: 'up' });
+  const mixed = calc('2026-11-01', istanbul, { rounding: { asr: 'up', maghrib: 'up', isha: 'down' } });
+  const nearest = calc('2026-11-01', istanbul);
   for (const prayer of PRAYERS) {
     assert.ok(up.times[prayer].minute - down.times[prayer].minute >= 0);
     assert.ok(up.times[prayer].minute - down.times[prayer].minute <= 1);
   }
+  assert.deepEqual(mixed.times.fajr, nearest.times.fajr);
+  assert.deepEqual(mixed.times.asr, up.times.asr);
+  assert.deepEqual(mixed.times.maghrib, up.times.maghrib);
+  assert.deepEqual(mixed.times.isha, down.times.isha);
 });
 
 test('invalid dates, coordinates, zones and typoed parameters fail explicitly', () => {
@@ -132,7 +138,8 @@ test('invalid dates, coordinates, zones and typoed parameters fail explicitly', 
   }
   for (const config of [{ fajrAngle: -18 }, { ishaAngle: '17' }, { madhab: 'typo' },
     { adjustments: { fajir: 1 } }, { adjustments: { fajr: Infinity } }, { adjustmets: {} },
-    { rounding: 'typo' }, { polarCircleResolution: 'typo' }, { highLatitudeRule: 'typo' }, { adjustments: null }]) {
+    { rounding: 'typo' }, { rounding: { asr: 'typo' } }, { rounding: { fajir: 'up' } }, { rounding: null },
+    { polarCircleResolution: 'typo' }, { highLatitudeRule: 'typo' }, { adjustments: null }]) {
     assert.throws(() => calc('2026-11-01', istanbul, config));
   }
 });

@@ -67,9 +67,23 @@ export function resolveConfig(overrides = {}) {
     ['madhab', ['Shafi', 'Hanafi']],
     ['highLatitudeRule', ['MiddleOfTheNight', 'SeventhOfTheNight', 'TwilightAngle']],
     ['polarCircleResolution', ['Unresolved', 'AqrabBalad', 'AqrabYaum']],
-    ['rounding', ['nearest', 'up', 'down']],
   ]) {
     if (!choices.includes(config[key])) throw new RangeError(`Invalid ${key}`);
+  }
+  const roundingChoices = ['nearest', 'up', 'down'];
+  if (typeof config.rounding === 'string') {
+    if (!roundingChoices.includes(config.rounding)) throw new RangeError('Invalid rounding');
+  } else {
+    requireObject(config.rounding, 'rounding');
+    const resolved = {};
+    for (const prayer of PRAYERS) resolved[prayer] = 'nearest';
+    for (const key of Object.keys(config.rounding)) {
+      if (!PRAYERS.includes(key) || !roundingChoices.includes(config.rounding[key])) {
+        throw new RangeError(`Invalid rounding: ${key}`);
+      }
+      resolved[key] = config.rounding[key];
+    }
+    config.rounding = resolved;
   }
   return config;
 }
@@ -140,9 +154,11 @@ export function calculatePrayerTimes(date, location, overrides = {}) {
     if (attempt === 2) throw new RangeError('Cannot align solar transit with the requested civil day');
     solarDate = addDays(solarDate, -offset);
   }
-  const round = { nearest: Math.round, up: Math.ceil, down: Math.floor }[config.rounding];
+  const roundFns = { nearest: Math.round, up: Math.ceil, down: Math.floor };
   const times = Object.fromEntries(PRAYERS.map(prayer => {
     const instant = computed[prayer];
+    const mode = typeof config.rounding === 'string' ? config.rounding : config.rounding[prayer];
+    const round = roundFns[mode];
     return [prayer, Number.isFinite(instant.getTime())
       ? localTime(new Date(round(instant.getTime() / 60000) * 60000), date, fmt)
       : null];

@@ -37,10 +37,17 @@ bağımsız yeniden doğrulanması bu veri kümesinin sınırıdır.
 
 ## Kullanım sınırı
 
+**Yalnız test referansı; Diyanet talep ederse kaldırılır.**
+Bu dosyalar kamuya açık depoda yer alır; depo görünürlüğü ürün sahibi kararıdır.
+
 Yalnızca test/doğrulama: [plan madde 11](../../01_PLAN_CHANGES.md).
 Uygulamaya gömülmez; motor bu dosyaları içe aktarmaz. Kamuya açık sayfa olması
 yeniden dağıtım izni sayılmaz; izin durumu [UNKNOWN](../../../docs/LICENSES.md).
 Rakip uygulamalardan veya üçüncü taraf vakit API'lerinden veri alınmadı.
+
+Ayrılmış mevsimsel doğrulama kümeleri aynı şemayla
+`../prayer-ref-jun2026/` (1–30 Haziran 2026) ve
+`../prayer-ref-dec2026/` (1–30 Aralık 2026) klasörlerinde tutulur.
 
 Koordinatlar, saat dilimleri ve örneklem gerekçesi
 [locations.json](../../../spikes/prayer-calc/locations.json) içindedir.

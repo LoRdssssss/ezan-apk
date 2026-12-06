@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { PRAYERS, calculatePrayerTimes } from './engine.mjs';
-import { clockMinute, compareDay, compareDataset, summarize, validateReference } from './compare.mjs';
+import { clockMinute, compareDay, compareDataset, evaluateCoordinateSensitivity, evaluateRoundingGrid, loadMonthValidation, summarize, validateReference } from './compare.mjs';
 
 const manifest = JSON.parse(readFileSync(new URL('./locations.json', import.meta.url)));
 const references = Object.fromEntries(manifest.locations.map(l => [l.id,
@@ -73,4 +73,17 @@ test('real comparison includes 4500 events and separates foreign methodology', (
   // A fitted offset is only diagnostic: the provider profile stays untouched.
   assert.equal(result.config.adjustments.sunrise, -7);
   assert.ok(istanbul.diagnosticResidual.maxAbs <= istanbul.total.maxAbs);
+});
+
+test('rounding grid, coordinate sensitivity and June/December holdouts validate cleanly', () => {
+  const grid = evaluateRoundingGrid(manifest, references);
+  assert.equal(grid.length, 6);
+  const sensitivity = evaluateCoordinateSensitivity(manifest, references);
+  assert.equal(sensitivity.length, 15);
+  for (const [folder, start] of [['prayer-ref-jun2026', '2026-06-01'], ['prayer-ref-dec2026', '2026-12-01']]) {
+    const val = loadMonthValidation(manifest, folder, start);
+    assert.equal(val.uniform.groups.TR.count, 3600);
+    assert.equal(val.uniform.groups.abroad.count, 900);
+    assert.ok(val.uniform.groups.TR.exact > val.novFitted.groups.TR.exact);
+  }
 });

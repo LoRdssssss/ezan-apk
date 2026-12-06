@@ -1,8 +1,10 @@
 # G-007 — Vakit hesaplama doğruluğu
 
+**Karar özeti:** Türkiye 0 dk kabul kapısı **GEÇMEDİ** (kalibrasyonda maks 2 dk, ayrılmış Haziran/Aralık doğrulamasında maks 1 dk). En kararlı genelleşen parametre seti varsayılan `DEFAULT_CONFIG` (`rounding: "nearest"`, `adjustments: {fajr:0, sunrise:-7, dhuhr:5, asr:4, maghrib:7, isha:0}`) olup Kasım'da aşırı uyan `up` yuvarlaması Haziran ve Aralık'ta bozulduğu için reddedildi. Kalan azami fark: Kasım İkindi'de 2 dk, diğer vakitler ile Haziran/Aralık aylarında 1 dk.
+
 ## Sonuç ve kabul kapısı
 
-CONFIRMED: 2026-11-01–2026-11-30 dönemi için
+CONFIRMED: 2026-11-01–2026-11-30 kalibrasyon dönemi için
 20 Türkiye + 5 yurt dışı nokta × 30 gün × 6 vakit karşılaştırıldı.
 Bu dosya `npm run prayer:compare` ile yerel referanslardan üretilir.
 
@@ -16,6 +18,59 @@ Eksik/hesaplanamayan vakit: Türkiye 0, yurt dışı 0.
 Yurt dışı yöntem farkları Türkiye hata ölçütüne katılmaz.
 Bu deney, motorun Diyanet ile birebir uyumlu olduğunu veya yayına hazır olduğunu kanıtlamaz.
 Plan değişiklikleri madde 7 uyarınca doğruluk kapısı açık kalır.
+
+## Yuvarlama yönü ızgarası — kalibrasyon (Kasım 2026, 6 vakit × 3 mod)
+
+Kasım 2026'da her vakit için `nearest`, `up` ve `down` yuvarlama modları (vakit başına 600 Türkiye olayı) karşılaştırıldı:
+
+| Vakit | `nearest` (tam / MAE / maks) | `up` (tam / MAE / maks) | `down` (tam / MAE / maks) | Kasım'da en iyi |
+| --- | --- | --- | --- | --- |
+| İmsak | 575/600 / 0.042 / 1 | 283/600 / 0.528 / 1 | 330/600 / 0.450 / 1 | `nearest` |
+| Güneş | 496/600 / 0.173 / 1 | 230/600 / 0.617 / 1 | 381/600 / 0.365 / 1 | `nearest` |
+| Öğle | 576/600 / 0.040 / 1 | 307/600 / 0.488 / 1 | 308/600 / 0.487 / 1 | `nearest` |
+| İkindi | 92/600 / 0.868 / 2 | 370/600 / 0.383 / 1 | 0/600 / 1.365 / 2 | `up` |
+| Akşam | 300/600 / 0.500 / 1 | 522/600 / 0.130 / 1 | 32/600 / 1.017 / 2 | `up` |
+| Yatsı | 306/600 / 0.490 / 1 | 500/600 / 0.167 / 1 | 60/600 / 0.970 / 2 | `up` |
+
+Kasım 2026'da en iyi görünen `{asr:'up', maghrib:'up', isha:'up'}` birleşimi Kasım tam eşleşmesini 2345/3600'den 3039/3600'e (maks 1 dk) çıkarır; ancak aşağıdaki ayrılmış doğrulama aylarında **aşırı uyum (overfitting)** yaptığı kanıtlanmıştır.
+
+## Ayrılmış doğrulama verisi (Haziran 2026 ve Aralık 2026)
+
+Kalibrasyon (Kasım 2026) dışındaki iki farklı mevsimde (2026-06-01–2026-06-30 ve 2026-12-01–2026-12-30, aynı 20 Türkiye noktası × 30 gün = 3600 olay/ay) varsayılan `nearest` ile Kasım'dan seçilen `{asr:'up', maghrib:'up', isha:'up'}` karşılaştırıldı:
+
+| Dönem (rol) | Profil | Türkiye tam eşleşme | MAE (dk) | Maks (dk) | Yurt dışı tam / maks |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-01–2026-11-30 (Kalibrasyon) | `nearest` (varsayılan) | 2345 / 3600 | 0.352 | 2 | 439/900 / 7 |
+| 2026-06-01–2026-06-30 (Doğrulama) | `nearest` (varsayılan) | 2990 / 3600 | 0.169 | 1 | 579/900 / 143 |
+| 2026-06-01–2026-06-30 (Doğrulama) | Kasım `up` uyarlaması | 2209 / 3600 | 0.395 | 2 | 435/900 / 144 |
+| 2026-12-01–2026-12-30 (Doğrulama) | `nearest` (varsayılan) | 3001 / 3600 | 0.166 | 1 | 592/900 / 8 |
+| 2026-12-01–2026-12-30 (Doğrulama) | Kasım `up` uyarlaması | 2418 / 3600 | 0.328 | 1 | 509/900 / 8 |
+
+**Bulgu (`CONFIRMED`):** Kasım'a uydurulan vakit bazlı `up` yuvarlaması Haziran ve Aralık doğrulama aylarında tam eşleşmeyi belirgin biçimde düşürür (Haziran'da 2990 → 2209, maks fark 1 → 2 dk; Aralık'ta 3001 → 2418). Tekdüze `nearest` üç mevsimde toplam 10.800 Türkiye olayının 8.336'sında tam eşleşme ve Haziran ile Aralık'ta ≤ 1 dk azami sapma verir.
+
+## Hesap noktası koordinat duyarlılığı (±0,05°, Kasım 2026)
+
+Diyanet resmi il/ilçe hesap koordinatı kamuya açık olmadığı için 3 şehirde ±0,05° (~4–5 km) kaydırma deneyi yapıldı:
+
+| Şehir | Kaydırma | Güneş tam / ort. (dk) | İkindi tam / ort. (dk) |
+| --- | --- | --- | --- |
+| İstanbul | Temel (0, 0) | 25/30 / 0.167 | 2/30 / -0.967 |
+| İstanbul | +0.05° enlem | 23/30 / 0.233 | 2/30 / -0.967 |
+| İstanbul | -0.05° enlem | 28/30 / 0.067 | 6/30 / -0.800 |
+| İstanbul | +0.05° boylam | 29/30 / -0.033 | 2/30 / -1.033 |
+| İstanbul | -0.05° boylam | 20/30 / 0.333 | 7/30 / -0.767 |
+| Ankara | Temel (0, 0) | 26/30 / 0.133 | 5/30 / -0.933 |
+| Ankara | +0.05° enlem | 22/30 / 0.267 | 2/30 / -1.100 |
+| Ankara | -0.05° enlem | 29/30 / -0.033 | 6/30 / -0.833 |
+| Ankara | +0.05° boylam | 27/30 / -0.100 | 0/30 / -1.200 |
+| Ankara | -0.05° boylam | 19/30 / 0.367 | 6/30 / -0.800 |
+| Antalya | Temel (0, 0) | 30/30 / 0.000 | 2/30 / -1.000 |
+| Antalya | +0.05° enlem | 20/30 / 0.333 | 1/30 / -1.100 |
+| Antalya | -0.05° enlem | 30/30 / 0.000 | 6/30 / -0.800 |
+| Antalya | +0.05° boylam | 30/30 / 0.000 | 0/30 / -1.167 |
+| Antalya | -0.05° boylam | 16/30 / 0.467 | 8/30 / -0.733 |
+
+Güneş vaktinde ±0,05° boylam/enlem kayması İstanbul'da 25/30 tam eşleşmeyi 29/30'a, Ankara'da 26/30'u 29/30'a çıkararak 0,1–0,3 dk sapmanın şehir merkezi koordinat belirsizliğinden etkilenebildiğini gösterir.
 
 ## Yöntem ve veri kapsamı
 
