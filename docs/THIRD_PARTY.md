@@ -60,7 +60,7 @@ CONFIRMED (1 Kasım 2026): Kurulan npm paketinin `LICENSE` dosyası okunup
 yukarıdaki kanıt dosyasına değiştirilmeden alındı. MIT; ticari kullanıma,
 değiştirmeye ve dağıtıma izin verir; telif ve izin metni kopyalarda korunur.
 Hak sahibi: Copyright (c) 2016 Batoul Apps. İleride uygulama paketine alınırsa
-same bildirim paketle birlikte dağıtılır. Sürüm/bütünlük `package-lock.json` içindedir.
+aynı bildirim paketle birlikte dağıtılır. Sürüm/bütünlük `package-lock.json` içindedir.
 
 Bu lisans algoritma paketini kapsar. Diyanet referans tablolarına veya diğer
 dini içeriklere lisans vermez. Resmi tabloların test kullanımı

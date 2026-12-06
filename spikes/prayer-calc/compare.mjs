@@ -358,7 +358,7 @@ function main() {
   ];
   for (const [path, content] of artifacts) {
     if (args.includes('--check')) {
-      if (readFileSync(path, 'utf8') !== content) throw new Error(`Stale generated artifact: ${path}`);
+      if (readFileSync(path, 'utf8').replace(/\r\n/g, '\n') !== content) throw new Error(`Stale generated artifact: ${path}`);
     } else { mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, content); }
   }
   for (const [group, stats] of Object.entries(result.groups)) {
