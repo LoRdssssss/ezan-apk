@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "assets": {
+    "cities_tr.json": {
+      "sha256": "99b5592949ab552645d31a7cebba2e7e5c706f050c7baf1f50130a55c6735dc6",
+      "bytes": 11267
+    },
+    "zikirler.json": {
+      "sha256": "5ff475a4385e143f626f22378c3c93c3a2ea7c53ec1db369f9ac9a97cc2ed456",
+      "bytes": 1488
+    },
+    "dini_gunler.json": {
+      "sha256": "d4bb62a1ef29e17aefd0216965b71ccb77590af5e8a17f518348374332186d2a",
+      "bytes": 2324
+    },
+    "hadis_dua_pool.json": {
+      "sha256": "4c897122417eb4ee97db3f35045b82f0b1d2d348abaaa2239c688afadeb675b6",
+      "bytes": 425
+    }
+  }
+}

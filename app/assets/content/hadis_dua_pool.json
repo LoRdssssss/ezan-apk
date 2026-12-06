@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "approvalStatus": "UNKNOWN_PENDING_LICENSE_AND_THEOLOGIAN",
+  "noticeTr": "Kural K5 gereği yazılı lisansı ve ilahiyatçı onayı doğrulanmamış hadis, dua, Kuran meali metinleri uygulamaya gömülmemiştir. İzinler docs/LICENSES.md dosyasına eklendiğinde bu havuz statik JSON üzerinden güncellenecektir.",
+  "hadiths": [],
+  "duas": [],
+  "esmaStatus": "PENDING_LICENSE_AND_THEOLOGIAN"
+}

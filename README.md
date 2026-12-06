@@ -1,48 +1,36 @@
-# ezan-apk
+# ezan-apk (Vakit Rehberi)
 
-Reklamsız, ücretsiz, Diyanet uyumlu namaz vakti ve ibadet uygulaması (Android + iOS).
+Reklamsız, izleyicisiz, aboneliksiz, Diyanet yöntemiyle uyumlu ve internetsiz namaz vakti + ezan alarmı uygulaması (Android + iOS).
 
-- Plan: [`research/00_MASTER_PLAN.md`](research/00_MASTER_PLAN.md)
-- Plan değişiklikleri: [`research/01_PLAN_CHANGES.md`](research/01_PLAN_CHANGES.md)
-- Ajan kuralları (Codex, Gemini): [`AGENTS.md`](AGENTS.md)
-- Windows test laboratuvarı: [kurulum kılavuzu](research/01_LAB_SETUP.md)
-- Bildirim / ses ölçüm aracı: [Bildirim Kaydedici](tools/notif-logger/README.md)
-- İçerik izinleri: [lisans kayıtları](docs/LICENSES.md)
-- Araçlar ve paketler: [üçüncü taraf envanteri](docs/THIRD_PARTY.md)
-- Vakit motoru denemesi: [kod ve kullanım](spikes/prayer-calc/README.md),
-  [Diyanet karşılaştırması](research/07_PRAYER_TIME_ACCURACY.md)
+## Belgeler ve Mimari
 
-## Geliştirme durumu
-
-Henüz uygulama iskeleti yoktur. `research/01_PLAN_CHANGES.md` uyarınca ilk
-çalışma risk denemesidir; Flutter / React Native kararı bu denemede verilir.
-`app/` ve yerel modül klasörleri bu aşamada yalnızca yer tutucudur.
-
-## Belge kontrolleri
-
-Node.js 24 ve npm ile depo kökünde:
-
-```bash
-npm ci
-npm run lint:md
-npm run check:links
-```
-
-Bağlantı kontrolü Bash gerektirir (Windows'ta Git Bash kullanılabilir).
-Yerel dosyalar ve dış bağlantılar denetlenir; dış bağlantılar için ağ erişimi
-gerekir. CI aynı komutları her pull request ve `main` güncellemesinde çalıştırır.
+- Ana plan & değişiklikler: [`research/00_MASTER_PLAN.md`](research/00_MASTER_PLAN.md) · [`research/01_PLAN_CHANGES.md`](research/01_PLAN_CHANGES.md)
+- Ajan kuralları: [`AGENTS.md`](AGENTS.md)
+- Faz A araştırmaları (`A1`–`A7`): [`research/README.md`](research/README.md) (20 rakip, 23.991 yorum, Exodus gizlilik denetimi, 3 mevsim × 25 şehir Diyanet karşılaştırması, PRD)
+- Tasarım sistemi & marka: [`design/DESIGN_SYSTEM.md`](design/DESIGN_SYSTEM.md) · [`design/BRAND.md`](design/BRAND.md)
+- Yayın denetimi: [`research/11_RELEASE_AUDIT.md`](research/11_RELEASE_AUDIT.md)
+- İçerik izinleri & üçüncü taraf envanteri: [`docs/LICENSES.md`](docs/LICENSES.md) · [`docs/THIRD_PARTY.md`](docs/THIRD_PARTY.md)
 
 ## Klasörler
 
 | Yol | Amaç |
 | --- | --- |
-| [research/](research/README.md) | Araştırma, veri, kanıt ve yardımcı araçlar |
-| [design/](design/README.md) | Tasarım ve erişilebilirlik çalışmaları |
-| [app/](app/README.md) | Çerçeve kararı sonrası mobil uygulama |
-| [native/android/](native/android/README.md) | Android alarm ve widget modülleri |
-| [native/ios/](native/ios/README.md) | iOS bildirim ve widget modülleri |
-| [content/](content/README.md) | İzni doğrulanmış içerik |
-| [server/](server/README.md) | Hakları doğrulandıktan sonra statik veri üretimi |
-| [docs/](docs/README.md) | Lisans ve bağımlılık kayıtları |
+| [`app/`](app/README.md) | Flutter mobil uygulaması (`adhan_dart`, %200 font uyumu, Basit Mod, Kıble, Zikirmatik, İmsakiye) |
+| [`native/android/`](native/android/README.md) | Android Kotlin `AlarmManager.setAlarmClock`, Direct Boot, ForegroundService, Widget dokümantasyonu |
+| [`native/ios/`](native/ios/README.md) | iOS Swift hibrit alarm yöneticisi ve WidgetKit şablonu |
+| [`spikes/android-alarm/`](spikes/android-alarm/README.md) | G-004 bağımsız Android alarm çekirdeği prototipi |
+| [`spikes/prayer-calc/`](spikes/prayer-calc/README.md) | G-007 çevrimdışı vakit hesaplama ve Diyanet karşılaştırma motoru |
+| [`content/`](content/README.md) | Lisans durumu belgeli 81 il, zikir, dini günler ve özgün sentezlenmiş uyarı sesleri |
+| [`server/`](server/README.md) | Statik içerik şema doğrulayıcısı ve SHA-256 manifest üreticisi |
+| [`tools/notif-logger/`](tools/notif-logger/README.md) | Bildirim Kaydedici test aracı |
 
-Roller: Sercan (ürün sahibi) · Claude (plan, görev kartları, denetim) · Codex / Gemini (geliştirme).
+## Hızlı Doğrulama
+
+```bash
+npm ci
+npm test
+npm run prayer:check
+npm run lint:md
+node server/build_static_content.mjs
+cd app && flutter analyze && flutter test
+```

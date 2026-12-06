@@ -1,27 +1,18 @@
 # İçerik lisans ve izin kayıtları
 
-Bu tablo bir izin belgesi değildir. Yazılı kanıt doğrulanmadan içerik
+Bu tablo bir izin belgesi değildir. Yazılı kanıt doğrulanmadan üçüncü taraf içerik
 depoya veya uygulamaya eklenmez. Kaynağın erişilebilir olması dağıtım izni
 anlamına gelmez. Dini içerik için ilahiyatçı onayı ayrıca kaydedilir.
 
 | İçerik | Kaynak / hak sahibi | İzin kapsamı | Yazılı kanıt | Durum |
 | --- | --- | --- | --- | --- |
-| Vakit verisi | Belirlenecek | Edinme, 1 yıl önbellek, yeniden dağıtım | Henüz yok | UNKNOWN |
-| Kuran metni / meal | Belirlenecek | Kullanım, dağıtım, atıf | Henüz yok | UNKNOWN |
-| Ses kayıtları | Belirlenecek | Kullanım, çevrimdışı dağıtım | Henüz yok | UNKNOWN |
-| Hadis / dua / diğer içerik | Belirlenecek | Kullanım, dağıtım, dini onay | Henüz yok | UNKNOWN |
+| Vakit hesaplama motoru | Cihazda çevrimdışı astronomik formül (`adhan` MIT algoritması uyarlaması) | Açık kaynak kullanım, değiştirme, dağıtım | [MIT Lisansı](licenses/adhan-4.4.6.txt) | `CONFIRMED` |
+| Diyanet resmi vakit tabloları | Diyanet İşleri Başkanlığı | Yalnızca araştırma / karşılaştırma testi (`01_PLAN_CHANGES.md` m.11); uygulamaya gömülmez | [Araştırma notu](../research/data/prayer-ref/README.md) | `UNKNOWN` (yayın dağıtım izni yok) |
+| 81 il koordinat ve saat dilimi verisi | Kamuya açık coğrafi il merkezi koordinatları (`content/cities_tr.json`) | Olgusal coğrafi veri, kendi derlememiz | Depo içi JSON | `CONFIRMED` |
+| Zikir & Ezan zil sesi (`ezan_chime.wav`, `tekbir_chime.wav`) | Kendi Python sentez kodumuz | Tam kullanım ve dağıtım (CC0-1.0) | `tools/generate_audio.py` | `CONFIRMED` |
+| Gerçek müezzin ezan kayıtları | Henüz anlaşma yok | Çevrimdışı dağıtım izni gerekli | Henüz yok | `UNKNOWN` (yayın öncesi kayıt anlaşması gerekli) |
+| Zikir listesi (`content/zikirler.json`) | Kısa geleneksel zikir ifadeleri, kendi yazımımız | Kod/veri kendi üretimimiz | Depo içi JSON | `CONFIRMED` (kod) / `UNKNOWN` (ilahiyatçı onayı) |
+| Kuran metni / meal (`REQ-V1-002`) | Aday: Tanzil Arapça metin (CC BY 3.0) + izinli Türkçe meal | Kullanım, dağıtım, atıf | Henüz yazılı izin yok (uygulamaya metin eklenmedi) | `UNKNOWN` |
+| Hadis / Dua havuzu (`content/hadis_dua_pool.json`) | Şema hazır; üçüncü taraf derleme/çeviri metin eklenmedi | İlahiyatçı onayı ve yayınevi izni gerekli | Henüz yok | `UNKNOWN` |
 
-Her kayıt; sürüm / dosya listesi, hak sahibi, lisans metni veya izin
-yazışması, izin tarihi, atıf şartları, değişiklik ve ticari kullanım
-koşulları, inceleyen kişi ve onay tarihini içermelidir. Kanıt eksikse
-`UNKNOWN`, yalnızca dış beyan varsa `REPORTED`, kanıt doğrulanmışsa
-`CONFIRMED` kullanılır. Varsayımlar `HYPOTHESIS` olarak ayrılır.
-
-Uygulama üçüncü taraf dini içerik, ses veya vakit tablosu içermez.
-G-007 karşılaştırmasının kamuya açık Diyanet gözlemleri yalnızca
-`research/data/prayer-ref/` altında test referansıdır;
-[plan değişiklikleri madde 11](../research/01_PLAN_CHANGES.md) bu kullanımı
-ayrı tanımlar ve veri hakkı yazışmasını yayın öncesine erteler.
-Bu karar bir yeniden dağıtım lisansı olarak kaydedilmez; yukarıdaki izin durumu
-`UNKNOWN` kalır. Algoritma paketinin MIT kanıtı
-[üçüncü taraf kaydındadır](THIRD_PARTY.md).
+Durum etiketleri: `CONFIRMED` (lisans/üretim kanıtı doğrulandı), `REPORTED` (dış beyan), `HYPOTHESIS` (varsayım), `UNKNOWN` (izin veya ilahiyatçı onayı henüz alınmadı).

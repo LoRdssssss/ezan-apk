@@ -1,0 +1,1120 @@
+{
+  "generatedAt": "2026-12-06T22:14:16.096Z",
+  "totalAnalyzed": 23991,
+  "totalLow": 6821,
+  "totalLow90": 1707,
+  "totalHigh": 17170,
+  "globalComplaintRatesPct": {
+    "R": {
+      "count": 3419,
+      "pctOfLow": 50.1
+    },
+    "X": {
+      "count": 1509,
+      "pctOfLow": 22.1
+    },
+    "Q": {
+      "count": 1149,
+      "pctOfLow": 16.8
+    },
+    "P": {
+      "count": 996,
+      "pctOfLow": 14.6
+    },
+    "N": {
+      "count": 788,
+      "pctOfLow": 11.6
+    },
+    "S": {
+      "count": 604,
+      "pctOfLow": 8.9
+    },
+    "G": {
+      "count": 385,
+      "pctOfLow": 5.6
+    },
+    "L": {
+      "count": 301,
+      "pctOfLow": 4.4
+    },
+    "U": {
+      "count": 202,
+      "pctOfLow": 3
+    },
+    "C": {
+      "count": 114,
+      "pctOfLow": 1.7
+    },
+    "V": {
+      "count": 81,
+      "pctOfLow": 1.2
+    },
+    "D": {
+      "count": 53,
+      "pctOfLow": 0.8
+    }
+  },
+  "globalComplaint90RatesPct": {
+    "R": {
+      "count": 1331,
+      "pctOfLow90": 78
+    },
+    "S": {
+      "count": 205,
+      "pctOfLow90": 12
+    },
+    "X": {
+      "count": 180,
+      "pctOfLow90": 10.5
+    },
+    "Q": {
+      "count": 172,
+      "pctOfLow90": 10.1
+    },
+    "P": {
+      "count": 159,
+      "pctOfLow90": 9.3
+    },
+    "N": {
+      "count": 121,
+      "pctOfLow90": 7.1
+    },
+    "G": {
+      "count": 110,
+      "pctOfLow90": 6.4
+    },
+    "C": {
+      "count": 43,
+      "pctOfLow90": 2.5
+    },
+    "U": {
+      "count": 31,
+      "pctOfLow90": 1.8
+    },
+    "L": {
+      "count": 28,
+      "pctOfLow90": 1.6
+    },
+    "V": {
+      "count": 12,
+      "pctOfLow90": 0.7
+    },
+    "D": {
+      "count": 5,
+      "pctOfLow90": 0.3
+    }
+  },
+  "globalPraiseCounts": {
+    "sade_arayuz": 1458,
+    "kuran_ses_meal": 1408,
+    "widget": 469,
+    "hadis_dua": 436,
+    "kible": 181,
+    "diyanet_uyumu": 162,
+    "reklamsiz": 155,
+    "ezan_sesi": 87,
+    "bildirim_duzeni": 51,
+    "internetsiz": 30
+  },
+  "perApp": [
+    {
+      "id": "ezanvaktipro",
+      "title": "Ezan Vakti Pro: Namaz, Kuran",
+      "group": "TR-1",
+      "depth": "Derin",
+      "totalReviews": 3000,
+      "lowCount": 1481,
+      "low90Count": 1348,
+      "low365Count": 1481,
+      "highCount": 1519,
+      "complaintRatesPct": {
+        "R": 86.6,
+        "N": 4.2,
+        "G": 6.3,
+        "Q": 6.6,
+        "L": 0.5,
+        "X": 8.8,
+        "S": 13.5,
+        "P": 6.7,
+        "C": 2.2,
+        "V": 0.3,
+        "U": 0.8,
+        "D": 0.1
+      },
+      "complaintCounts": {
+        "R": 1283,
+        "N": 62,
+        "G": 94,
+        "Q": 98,
+        "L": 8,
+        "X": 131,
+        "S": 200,
+        "P": 99,
+        "C": 33,
+        "V": 4,
+        "U": 12,
+        "D": 2
+      },
+      "complaintRates90Pct": {
+        "R": 87.5,
+        "N": 3.9,
+        "G": 6.4,
+        "Q": 6.6,
+        "L": 0.5,
+        "X": 8.4,
+        "S": 13.4,
+        "P": 6.6,
+        "C": 2.3,
+        "V": 0.3,
+        "U": 0.7,
+        "D": 0.1
+      },
+      "praiseCounts": {
+        "sade_arayuz": 45,
+        "hadis_dua": 30,
+        "kuran_ses_meal": 23,
+        "reklamsiz": 11,
+        "widget": 13,
+        "bildirim_duzeni": 5,
+        "kible": 10,
+        "diyanet_uyumu": 4,
+        "ezan_sesi": 5,
+        "internetsiz": 3
+      }
+    },
+    {
+      "id": "ediyanet",
+      "title": "e-Diyanet",
+      "group": "TR-1",
+      "depth": "Derin",
+      "totalReviews": 3000,
+      "lowCount": 1087,
+      "low90Count": 213,
+      "low365Count": 1087,
+      "highCount": 1913,
+      "complaintRatesPct": {
+        "R": 34.5,
+        "Q": 19.6,
+        "G": 7.5,
+        "N": 28.2,
+        "P": 19.6,
+        "X": 19,
+        "L": 17.9,
+        "U": 6.2,
+        "V": 1.9,
+        "S": 1.7,
+        "C": 3.2,
+        "D": 0.5
+      },
+      "complaintCounts": {
+        "R": 375,
+        "Q": 213,
+        "G": 82,
+        "N": 306,
+        "P": 213,
+        "X": 207,
+        "L": 195,
+        "U": 67,
+        "V": 21,
+        "S": 18,
+        "C": 35,
+        "D": 5
+      },
+      "complaintRates90Pct": {
+        "R": 34.7,
+        "Q": 30.5,
+        "G": 7,
+        "N": 21.1,
+        "P": 21.6,
+        "X": 18.3,
+        "L": 9.4,
+        "U": 6.6,
+        "V": 2.3,
+        "S": 1.9,
+        "C": 4.7,
+        "D": 0.5
+      },
+      "praiseCounts": {
+        "kuran_ses_meal": 284,
+        "widget": 230,
+        "sade_arayuz": 301,
+        "bildirim_duzeni": 12,
+        "hadis_dua": 94,
+        "kible": 45,
+        "reklamsiz": 32,
+        "diyanet_uyumu": 106,
+        "internetsiz": 2,
+        "ezan_sesi": 10
+      }
+    },
+    {
+      "id": "diyanetbg",
+      "title": "Diyanet: Namaz Vakitleri",
+      "group": "TR-1",
+      "depth": "Orta",
+      "totalReviews": 18,
+      "lowCount": 3,
+      "low90Count": 3,
+      "low365Count": 3,
+      "highCount": 15,
+      "complaintRatesPct": {
+        "X": 100
+      },
+      "complaintCounts": {
+        "X": 3
+      },
+      "complaintRates90Pct": {
+        "X": 100
+      },
+      "praiseCounts": {
+        "reklamsiz": 4,
+        "sade_arayuz": 3,
+        "widget": 1
+      }
+    },
+    {
+      "id": "namazvaktipro-ravza",
+      "title": "Namaz Vakti Pro: Ezan ve Kıble",
+      "group": "TR-1",
+      "depth": "Derin",
+      "totalReviews": 1500,
+      "lowCount": 313,
+      "low90Count": 6,
+      "low365Count": 23,
+      "highCount": 1187,
+      "complaintRatesPct": {
+        "Q": 13.1,
+        "G": 2.9,
+        "N": 20.4,
+        "R": 28.4,
+        "U": 2.6,
+        "X": 31,
+        "S": 2.2,
+        "V": 2.6,
+        "L": 6.7,
+        "P": 21.1
+      },
+      "complaintCounts": {
+        "Q": 41,
+        "G": 9,
+        "N": 64,
+        "R": 89,
+        "U": 8,
+        "X": 97,
+        "S": 7,
+        "V": 8,
+        "L": 21,
+        "P": 66
+      },
+      "complaintRates90Pct": {
+        "Q": 33.3,
+        "G": 16.7,
+        "N": 33.3,
+        "R": 50,
+        "U": 16.7,
+        "X": 16.7
+      },
+      "praiseCounts": {
+        "sade_arayuz": 112,
+        "kuran_ses_meal": 68,
+        "widget": 64,
+        "diyanet_uyumu": 9,
+        "reklamsiz": 8,
+        "hadis_dua": 55,
+        "kible": 12,
+        "ezan_sesi": 13,
+        "internetsiz": 5,
+        "bildirim_duzeni": 3
+      }
+    },
+    {
+      "id": "namazalarmkible",
+      "title": "Namaz Vakitleri: Alarm & Kıble",
+      "group": "TR-1",
+      "depth": "Derin",
+      "totalReviews": 3000,
+      "lowCount": 1016,
+      "low90Count": 44,
+      "low365Count": 373,
+      "highCount": 1984,
+      "complaintRatesPct": {
+        "L": 1.8,
+        "R": 67.1,
+        "X": 15,
+        "G": 3.6,
+        "N": 13.1,
+        "S": 16.8,
+        "P": 11.9,
+        "C": 0.7,
+        "Q": 4.1,
+        "U": 2.9,
+        "V": 2.1,
+        "D": 0.2
+      },
+      "complaintCounts": {
+        "L": 18,
+        "R": 682,
+        "X": 152,
+        "G": 37,
+        "N": 133,
+        "S": 171,
+        "P": 121,
+        "C": 7,
+        "Q": 42,
+        "U": 29,
+        "V": 21,
+        "D": 2
+      },
+      "complaintRates90Pct": {
+        "L": 2.3,
+        "R": 79.5,
+        "X": 11.4,
+        "G": 4.5,
+        "N": 9.1,
+        "S": 13.6,
+        "P": 18.2,
+        "C": 2.3,
+        "Q": 2.3,
+        "U": 4.5,
+        "V": 2.3
+      },
+      "praiseCounts": {
+        "sade_arayuz": 183,
+        "kible": 44,
+        "widget": 35,
+        "ezan_sesi": 13,
+        "kuran_ses_meal": 20,
+        "diyanet_uyumu": 11,
+        "bildirim_duzeni": 9,
+        "hadis_dua": 25,
+        "reklamsiz": 10,
+        "internetsiz": 4
+      }
+    },
+    {
+      "id": "ayetonline",
+      "title": "Ayet Online – Kilit Ekranı",
+      "group": "TR-1",
+      "depth": "Orta",
+      "totalReviews": 484,
+      "lowCount": 136,
+      "low90Count": 10,
+      "low365Count": 136,
+      "highCount": 348,
+      "complaintRatesPct": {
+        "R": 64,
+        "G": 7.4,
+        "S": 17.6,
+        "Q": 29.4,
+        "C": 1.5,
+        "P": 14,
+        "X": 15.4,
+        "N": 10.3,
+        "D": 0.7,
+        "L": 2.2,
+        "U": 1.5,
+        "V": 0.7
+      },
+      "complaintCounts": {
+        "R": 87,
+        "G": 10,
+        "S": 24,
+        "Q": 40,
+        "C": 2,
+        "P": 19,
+        "X": 21,
+        "N": 14,
+        "D": 1,
+        "L": 3,
+        "U": 2,
+        "V": 1
+      },
+      "complaintRates90Pct": {
+        "R": 90,
+        "G": 10,
+        "S": 40,
+        "Q": 10,
+        "C": 10,
+        "P": 10
+      },
+      "praiseCounts": {
+        "hadis_dua": 16,
+        "kuran_ses_meal": 22,
+        "sade_arayuz": 35,
+        "reklamsiz": 3,
+        "widget": 37,
+        "bildirim_duzeni": 1,
+        "diyanet_uyumu": 1,
+        "internetsiz": 2,
+        "kible": 3
+      }
+    },
+    {
+      "id": "muslimpro",
+      "title": "Muslim Pro: Namaz Saat, Ezan",
+      "group": "Global-2",
+      "depth": "Derin",
+      "totalReviews": 3000,
+      "lowCount": 712,
+      "low90Count": 3,
+      "low365Count": 15,
+      "highCount": 2288,
+      "complaintRatesPct": {
+        "R": 40.3,
+        "P": 9.7,
+        "S": 15.6,
+        "U": 1,
+        "Q": 11.1,
+        "X": 36.1,
+        "L": 3.5,
+        "G": 4.6,
+        "N": 5.6,
+        "D": 0.1,
+        "V": 2,
+        "C": 0.4
+      },
+      "complaintCounts": {
+        "R": 287,
+        "P": 69,
+        "S": 111,
+        "U": 7,
+        "Q": 79,
+        "X": 257,
+        "L": 25,
+        "G": 33,
+        "N": 40,
+        "D": 1,
+        "V": 14,
+        "C": 3
+      },
+      "complaintRates90Pct": {
+        "R": 100,
+        "P": 33.3,
+        "S": 33.3,
+        "U": 33.3
+      },
+      "praiseCounts": {
+        "sade_arayuz": 53,
+        "kuran_ses_meal": 52,
+        "hadis_dua": 45,
+        "kible": 20,
+        "widget": 8,
+        "ezan_sesi": 7,
+        "internetsiz": 3,
+        "diyanet_uyumu": 3,
+        "reklamsiz": 2,
+        "bildirim_duzeni": 2
+      }
+    },
+    {
+      "id": "athan",
+      "title": "Athan: Namaz Vakitleri, Kur'an",
+      "group": "Global-2",
+      "depth": "Orta",
+      "totalReviews": 218,
+      "lowCount": 51,
+      "low90Count": 0,
+      "low365Count": 9,
+      "highCount": 167,
+      "complaintRatesPct": {
+        "X": 47.1,
+        "L": 9.8,
+        "R": 41.2,
+        "G": 3.9,
+        "P": 7.8,
+        "Q": 5.9,
+        "N": 2
+      },
+      "complaintCounts": {
+        "X": 24,
+        "L": 5,
+        "R": 21,
+        "G": 2,
+        "P": 4,
+        "Q": 3,
+        "N": 1
+      },
+      "complaintRates90Pct": {},
+      "praiseCounts": {
+        "hadis_dua": 8,
+        "sade_arayuz": 11,
+        "kuran_ses_meal": 7,
+        "kible": 6,
+        "ezan_sesi": 1
+      }
+    },
+    {
+      "id": "pillars",
+      "title": "Pillars: Namaz Vakitleri",
+      "group": "Global-2",
+      "depth": "Derin",
+      "totalReviews": 22,
+      "lowCount": 4,
+      "low90Count": 0,
+      "low365Count": 1,
+      "highCount": 18,
+      "complaintRatesPct": {
+        "V": 25,
+        "X": 25,
+        "N": 25,
+        "L": 25,
+        "R": 25
+      },
+      "complaintCounts": {
+        "V": 1,
+        "X": 1,
+        "N": 1,
+        "L": 1,
+        "R": 1
+      },
+      "complaintRates90Pct": {},
+      "praiseCounts": {
+        "diyanet_uyumu": 1,
+        "reklamsiz": 3,
+        "sade_arayuz": 4,
+        "widget": 3,
+        "bildirim_duzeni": 1
+      }
+    },
+    {
+      "id": "mawaqit",
+      "title": "MAWAQIT: Prière, Coran, Adhan",
+      "group": "Global-2",
+      "depth": "Orta",
+      "totalReviews": 136,
+      "lowCount": 18,
+      "low90Count": 1,
+      "low365Count": 8,
+      "highCount": 118,
+      "complaintRatesPct": {
+        "S": 11.1,
+        "X": 55.6,
+        "R": 33.3,
+        "U": 5.6,
+        "L": 11.1,
+        "Q": 11.1,
+        "P": 5.6
+      },
+      "complaintCounts": {
+        "S": 2,
+        "X": 10,
+        "R": 6,
+        "U": 1,
+        "L": 2,
+        "Q": 2,
+        "P": 1
+      },
+      "complaintRates90Pct": {
+        "S": 100
+      },
+      "praiseCounts": {
+        "sade_arayuz": 6,
+        "hadis_dua": 4,
+        "kuran_ses_meal": 5,
+        "reklamsiz": 1,
+        "diyanet_uyumu": 1
+      }
+    },
+    {
+      "id": "islamveihsan",
+      "title": "Namaz Vakti (islamveihsan)",
+      "group": "TR-Reklamsız",
+      "depth": "Orta",
+      "totalReviews": 262,
+      "lowCount": 20,
+      "low90Count": 3,
+      "low365Count": 20,
+      "highCount": 242,
+      "complaintRatesPct": {
+        "R": 35,
+        "Q": 15,
+        "X": 30,
+        "N": 45,
+        "P": 5,
+        "L": 5
+      },
+      "complaintCounts": {
+        "R": 7,
+        "Q": 3,
+        "X": 6,
+        "N": 9,
+        "P": 1,
+        "L": 1
+      },
+      "complaintRates90Pct": {
+        "R": 66.7,
+        "Q": 33.3,
+        "X": 33.3,
+        "N": 33.3
+      },
+      "praiseCounts": {
+        "reklamsiz": 23,
+        "sade_arayuz": 75,
+        "hadis_dua": 14,
+        "kuran_ses_meal": 11,
+        "widget": 18,
+        "kible": 8,
+        "ezan_sesi": 3,
+        "bildirim_duzeni": 3,
+        "diyanet_uyumu": 1
+      }
+    },
+    {
+      "id": "vakitlerim",
+      "title": "Namaz Vakitleri",
+      "group": "TR-Reklamsız",
+      "depth": "Orta",
+      "totalReviews": 105,
+      "lowCount": 9,
+      "low90Count": 3,
+      "low365Count": 9,
+      "highCount": 96,
+      "complaintRatesPct": {
+        "N": 22.2,
+        "P": 11.1,
+        "X": 44.4,
+        "V": 11.1,
+        "R": 11.1,
+        "L": 11.1
+      },
+      "complaintCounts": {
+        "N": 2,
+        "P": 1,
+        "X": 4,
+        "V": 1,
+        "R": 1,
+        "L": 1
+      },
+      "complaintRates90Pct": {
+        "N": 66.7,
+        "P": 33.3,
+        "X": 33.3
+      },
+      "praiseCounts": {
+        "sade_arayuz": 42,
+        "widget": 10,
+        "kuran_ses_meal": 9,
+        "kible": 2,
+        "ezan_sesi": 2,
+        "reklamsiz": 14,
+        "hadis_dua": 3
+      }
+    },
+    {
+      "id": "ezan360",
+      "title": "Ezan360 - Ezan Vakti",
+      "group": "TR-Aday",
+      "depth": "Orta",
+      "totalReviews": 1000,
+      "lowCount": 195,
+      "low90Count": 30,
+      "low365Count": 195,
+      "highCount": 805,
+      "complaintRatesPct": {
+        "D": 0.5,
+        "U": 2.6,
+        "N": 26.2,
+        "G": 16.4,
+        "X": 26.7,
+        "Q": 4.6,
+        "S": 6.7,
+        "P": 13.3,
+        "R": 35.9,
+        "V": 1.5,
+        "L": 3.6,
+        "C": 3.6
+      },
+      "complaintCounts": {
+        "D": 1,
+        "U": 5,
+        "N": 51,
+        "G": 32,
+        "X": 52,
+        "Q": 9,
+        "S": 13,
+        "P": 26,
+        "R": 70,
+        "V": 3,
+        "L": 7,
+        "C": 7
+      },
+      "complaintRates90Pct": {
+        "D": 3.3,
+        "U": 10,
+        "N": 33.3,
+        "G": 10,
+        "X": 20,
+        "Q": 10,
+        "S": 10,
+        "P": 13.3,
+        "R": 33.3,
+        "V": 3.3
+      },
+      "praiseCounts": {
+        "sade_arayuz": 68,
+        "widget": 21,
+        "hadis_dua": 27,
+        "kuran_ses_meal": 16,
+        "kible": 15,
+        "reklamsiz": 12,
+        "ezan_sesi": 6,
+        "diyanet_uyumu": 2,
+        "bildirim_duzeni": 6
+      }
+    },
+    {
+      "id": "islamvakti",
+      "title": "İslam Vakti - Namaz Vakitleri",
+      "group": "TR-Aday",
+      "depth": "Orta",
+      "totalReviews": 1000,
+      "lowCount": 241,
+      "low90Count": 12,
+      "low365Count": 67,
+      "highCount": 759,
+      "complaintRatesPct": {
+        "R": 41.5,
+        "S": 5,
+        "G": 3.3,
+        "X": 29.5,
+        "P": 14.9,
+        "N": 19.5,
+        "Q": 6.2,
+        "L": 3.3,
+        "D": 2.1,
+        "U": 2.1,
+        "V": 1.7,
+        "C": 0.4
+      },
+      "complaintCounts": {
+        "R": 100,
+        "S": 12,
+        "G": 8,
+        "X": 71,
+        "P": 36,
+        "N": 47,
+        "Q": 15,
+        "L": 8,
+        "D": 5,
+        "U": 5,
+        "V": 4,
+        "C": 1
+      },
+      "complaintRates90Pct": {
+        "R": 66.7,
+        "S": 16.7,
+        "G": 8.3,
+        "X": 25,
+        "P": 16.7,
+        "N": 8.3
+      },
+      "praiseCounts": {
+        "widget": 10,
+        "hadis_dua": 32,
+        "kuran_ses_meal": 17,
+        "sade_arayuz": 42,
+        "bildirim_duzeni": 4,
+        "kible": 5,
+        "ezan_sesi": 4,
+        "reklamsiz": 2
+      }
+    },
+    {
+      "id": "ufukmarmara",
+      "title": "Ezan ALARMI",
+      "group": "TR-Aday",
+      "depth": "Orta",
+      "totalReviews": 1000,
+      "lowCount": 105,
+      "low90Count": 12,
+      "low365Count": 58,
+      "highCount": 895,
+      "complaintRatesPct": {
+        "P": 19,
+        "X": 40,
+        "Q": 1.9,
+        "N": 31.4,
+        "R": 18.1,
+        "C": 1.9,
+        "L": 3.8,
+        "U": 2.9,
+        "G": 1.9,
+        "D": 1,
+        "S": 1
+      },
+      "complaintCounts": {
+        "P": 20,
+        "X": 42,
+        "Q": 2,
+        "N": 33,
+        "R": 19,
+        "C": 2,
+        "L": 4,
+        "U": 3,
+        "G": 2,
+        "D": 1,
+        "S": 1
+      },
+      "complaintRates90Pct": {
+        "P": 25,
+        "X": 41.7,
+        "Q": 8.3,
+        "N": 16.7,
+        "R": 8.3
+      },
+      "praiseCounts": {
+        "hadis_dua": 23,
+        "sade_arayuz": 51,
+        "widget": 8,
+        "kuran_ses_meal": 23,
+        "ezan_sesi": 17,
+        "bildirim_duzeni": 5,
+        "reklamsiz": 3,
+        "kible": 11,
+        "diyanet_uyumu": 1,
+        "internetsiz": 1
+      }
+    },
+    {
+      "id": "greentech",
+      "title": "Kur’an (Tefsir ve kelime)",
+      "group": "Kuran-1",
+      "depth": "Derin",
+      "totalReviews": 851,
+      "lowCount": 32,
+      "low90Count": 0,
+      "low365Count": 6,
+      "highCount": 819,
+      "complaintRatesPct": {
+        "Q": 34.4,
+        "U": 6.3,
+        "X": 43.8,
+        "R": 28.1,
+        "S": 3.1,
+        "P": 9.4,
+        "G": 6.3
+      },
+      "complaintCounts": {
+        "Q": 11,
+        "U": 2,
+        "X": 14,
+        "R": 9,
+        "S": 1,
+        "P": 3,
+        "G": 2
+      },
+      "complaintRates90Pct": {},
+      "praiseCounts": {
+        "sade_arayuz": 62,
+        "kuran_ses_meal": 146,
+        "hadis_dua": 3,
+        "reklamsiz": 10,
+        "ezan_sesi": 2,
+        "widget": 1,
+        "diyanet_uyumu": 3
+      }
+    },
+    {
+      "id": "qurancom",
+      "title": "Quran for Android - Quran.com",
+      "group": "Kuran-1",
+      "depth": "Orta",
+      "totalReviews": 996,
+      "lowCount": 86,
+      "low90Count": 2,
+      "low365Count": 2,
+      "highCount": 910,
+      "complaintRatesPct": {
+        "R": 27.9,
+        "X": 37.2,
+        "Q": 34.9,
+        "P": 12.8,
+        "N": 1.2,
+        "G": 3.5,
+        "U": 1.2,
+        "S": 2.3
+      },
+      "complaintCounts": {
+        "R": 24,
+        "X": 32,
+        "Q": 30,
+        "P": 11,
+        "N": 1,
+        "G": 3,
+        "U": 1,
+        "S": 2
+      },
+      "complaintRates90Pct": {
+        "R": 50,
+        "X": 50
+      },
+      "praiseCounts": {
+        "sade_arayuz": 52,
+        "hadis_dua": 4,
+        "kuran_ses_meal": 99,
+        "reklamsiz": 10,
+        "diyanet_uyumu": 9,
+        "widget": 1,
+        "internetsiz": 2
+      }
+    },
+    {
+      "id": "hayrat",
+      "title": "Kuran",
+      "group": "Kuran-1",
+      "depth": "Derin",
+      "totalReviews": 3000,
+      "lowCount": 1089,
+      "low90Count": 6,
+      "low365Count": 46,
+      "highCount": 1911,
+      "complaintRatesPct": {
+        "Q": 44,
+        "G": 5,
+        "V": 0.1,
+        "X": 29.5,
+        "R": 27.5,
+        "P": 23.4,
+        "C": 1.6,
+        "U": 4.8,
+        "D": 2.9,
+        "N": 1.6,
+        "S": 0.7,
+        "L": 0.1
+      },
+      "complaintCounts": {
+        "Q": 479,
+        "G": 54,
+        "V": 1,
+        "X": 321,
+        "R": 299,
+        "P": 255,
+        "C": 17,
+        "U": 52,
+        "D": 32,
+        "N": 17,
+        "S": 8,
+        "L": 1
+      },
+      "complaintRates90Pct": {
+        "Q": 83.3,
+        "G": 16.7,
+        "V": 16.7,
+        "X": 16.7,
+        "R": 33.3
+      },
+      "praiseCounts": {
+        "kuran_ses_meal": 416,
+        "sade_arayuz": 203,
+        "hadis_dua": 36,
+        "widget": 6,
+        "reklamsiz": 3,
+        "diyanet_uyumu": 4,
+        "internetsiz": 6,
+        "ezan_sesi": 2
+      }
+    },
+    {
+      "id": "hasenat",
+      "title": "Hasenat Kuran Hatim",
+      "group": "Kuran-1",
+      "depth": "Orta",
+      "totalReviews": 1000,
+      "lowCount": 131,
+      "low90Count": 1,
+      "low365Count": 10,
+      "highCount": 869,
+      "complaintRatesPct": {
+        "P": 21.4,
+        "Q": 50.4,
+        "X": 23.7,
+        "C": 3.8,
+        "R": 30.5,
+        "U": 6.1,
+        "G": 9.9,
+        "D": 0.8,
+        "N": 1.5,
+        "S": 2.3,
+        "L": 0.8,
+        "V": 0.8
+      },
+      "complaintCounts": {
+        "P": 28,
+        "Q": 66,
+        "X": 31,
+        "C": 5,
+        "R": 40,
+        "U": 8,
+        "G": 13,
+        "D": 1,
+        "N": 2,
+        "S": 3,
+        "L": 1,
+        "V": 1
+      },
+      "complaintRates90Pct": {
+        "P": 100
+      },
+      "praiseCounts": {
+        "hadis_dua": 16,
+        "kuran_ses_meal": 157,
+        "sade_arayuz": 92,
+        "reklamsiz": 4,
+        "ezan_sesi": 2,
+        "diyanet_uyumu": 4,
+        "internetsiz": 2,
+        "widget": 3
+      }
+    },
+    {
+      "id": "tarteel",
+      "title": "Tarteel: Kuran Ezberle (AI)",
+      "group": "Kuran-1",
+      "depth": "Orta",
+      "totalReviews": 399,
+      "lowCount": 92,
+      "low90Count": 10,
+      "low365Count": 41,
+      "highCount": 307,
+      "complaintRatesPct": {
+        "Q": 17.4,
+        "X": 35.9,
+        "R": 20.7,
+        "S": 33.7,
+        "D": 2.2,
+        "N": 5.4,
+        "P": 25,
+        "V": 1.1,
+        "G": 4.3,
+        "C": 2.2
+      },
+      "complaintCounts": {
+        "Q": 16,
+        "X": 33,
+        "R": 19,
+        "S": 31,
+        "D": 2,
+        "N": 5,
+        "P": 23,
+        "V": 1,
+        "G": 4,
+        "C": 2
+      },
+      "complaintRates90Pct": {
+        "Q": 40,
+        "X": 10,
+        "R": 30,
+        "S": 40,
+        "D": 10,
+        "N": 10,
+        "P": 30
+      },
+      "praiseCounts": {
+        "kuran_ses_meal": 33,
+        "sade_arayuz": 18,
+        "diyanet_uyumu": 2,
+        "hadis_dua": 1
+      }
+    }
+  ]
+}

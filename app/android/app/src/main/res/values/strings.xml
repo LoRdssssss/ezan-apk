@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vakit Rehberi</string>
+    <string name="channel_alarm_name">Ezan Alarmları</string>
+    <string name="channel_alarm_desc">Namaz vakti alarmları ve sesli uyarılar</string>
+    <string name="action_stop">Durdur</string>
+    <string name="widget_description">Sonraki namaz vakti ve günlük vakitler</string>
+    <string name="widget_loading">Vakit Rehberi hazırlanıyor…</string>
+</resources>

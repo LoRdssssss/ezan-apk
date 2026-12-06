@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "theologicalReview": "PENDING",
+  "license": "Project-authored standard short dhikr phrases; theological review required before store release (docs/LICENSES.md)",
+  "items": [
+    {
+      "id": "subhanallah",
+      "title": "Sübhanallah",
+      "arabic": "سُبْحَانَ اللّٰهِ",
+      "meaningTr": "Allah her türlü eksiklikten münezzehtir.",
+      "defaultTarget": 33
+    },
+    {
+      "id": "elhamdulillah",
+      "title": "Elhamdülillah",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ",
+      "meaningTr": "Hamd yalnızca Allah'a mahsustur.",
+      "defaultTarget": 33
+    },
+    {
+      "id": "allahu_ekber",
+      "title": "Allahu Ekber",
+      "arabic": "اَللّٰهُ أَكْبَرُ",
+      "meaningTr": "Allah en büyüktür.",
+      "defaultTarget": 33
+    },
+    {
+      "id": "estagfirullah",
+      "title": "Estağfirullah",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ",
+      "meaningTr": "Allah'tan bağışlanma dilerim.",
+      "defaultTarget": 99
+    },
+    {
+      "id": "tevhid",
+      "title": "Kelime-i Tevhid",
+      "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ",
+      "meaningTr": "Allah'tan başka ilah yoktur.",
+      "defaultTarget": 100
+    },
+    {
+      "id": "salavat",
+      "title": "Salavat",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ",
+      "meaningTr": "Allah'ım, Muhammed'e salat eyle.",
+      "defaultTarget": 100
+    }
+  ]
+}

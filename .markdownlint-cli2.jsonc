@@ -1,6 +1,6 @@
 {
   "globs": ["**/*.md"],
-  "ignores": ["node_modules/**"],
+  "ignores": ["**/node_modules/**", "**/build/**", "**/.dart_tool/**"],
   "config": {
     "MD013": false,
     "MD024": { "siblings_only": true },

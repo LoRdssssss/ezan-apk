@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "note": "2026 tarihleri Diyanet dinigunler.php?yil=2026 sayfasından; 2027 tarihleri yaklaşık Hicri takvim hesabıdır (yayın öncesi resmi Diyanet takvimi ile teyit edilmelidir).",
+  "events": [
+    { "date": "2026-01-15", "hijri": "26 Receb 1447", "name": "Miraç Kandili", "source": "Diyanet 2026" },
+    { "date": "2026-02-02", "hijri": "14 Şaban 1447", "name": "Berat Kandili", "source": "Diyanet 2026" },
+    { "date": "2026-02-19", "hijri": "1 Ramazan 1447", "name": "Ramazan Başlangıcı", "source": "Diyanet 2026" },
+    { "date": "2026-03-16", "hijri": "26 Ramazan 1447", "name": "Kadir Gecesi", "source": "Diyanet 2026" },
+    { "date": "2026-03-20", "hijri": "1 Şevval 1447", "name": "Ramazan Bayramı (1. Gün)", "source": "Diyanet 2026" },
+    { "date": "2026-05-27", "hijri": "10 Zilhicce 1447", "name": "Kurban Bayramı (1. Gün)", "source": "Diyanet 2026" },
+    { "date": "2026-06-16", "hijri": "1 Muharrem 1448", "name": "Hicri Yılbaşı", "source": "Diyanet 2026" },
+    { "date": "2026-06-25", "hijri": "10 Muharrem 1448", "name": "Aşure Günü", "source": "Diyanet 2026" },
+    { "date": "2026-08-24", "hijri": "11 Rebiülevvel 1448", "name": "Mevlid Kandili", "source": "Diyanet 2026" },
+    { "date": "2026-12-10", "hijri": "1 Receb 1448", "name": "Üç Ayların Başlangıcı ve Regaib Kandili", "source": "Diyanet 2026" },
+    { "date": "2027-01-05", "hijri": "27 Receb 1448", "name": "Miraç Kandili (Tahmini)", "source": "Hicri hesap (onay bekler)" },
+    { "date": "2027-01-23", "hijri": "15 Şaban 1448", "name": "Berat Kandili (Tahmini)", "source": "Hicri hesap (onay bekler)" },
+    { "date": "2027-02-08", "hijri": "1 Ramazan 1448", "name": "Ramazan Başlangıcı (Tahmini)", "source": "Hicri hesap (onay bekler)" },
+    { "date": "2027-03-05", "hijri": "26 Ramazan 1448", "name": "Kadir Gecesi (Tahmini)", "source": "Hicri hesap (onay bekler)" },
+    { "date": "2027-03-09", "hijri": "1 Şevval 1448", "name": "Ramazan Bayramı (Tahmini)", "source": "Hicri hesap (onay bekler)" },
+    { "date": "2027-05-16", "hijri": "10 Zilhicce 1448", "name": "Kurban Bayramı (Tahmini)", "source": "Hicri hesap (onay bekler)" },
+    { "date": "2027-06-06", "hijri": "1 Muharrem 1449", "name": "Hicri Yılbaşı (Tahmini)", "source": "Hicri hesap (onay bekler)" }
+  ]
+}

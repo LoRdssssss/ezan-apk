@@ -1,0 +1,1203 @@
+{
+  "generatedAt": "2026-12-06T22:14:15.541Z",
+  "totalReviews": 23991,
+  "apps": [
+    {
+      "id": "ezanvaktipro",
+      "group": "TR-1",
+      "depth": "Derin",
+      "appId": "com.mobilexsoft.ezanvakti",
+      "iosTerm": "Ezan Vakti Pro",
+      "reviewCount": 3000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Ezan Vakti Pro: Namaz, Kuran",
+        "developer": "Deen Studios LLC-FZ",
+        "installs": "10.000.000+",
+        "minInstalls": 10000000,
+        "score": 4.562053,
+        "ratings": 1432076,
+        "reviewsCount": 236347,
+        "updated": "2026-12-03",
+        "version": "VARY",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://www.ezanvaktipro.com/en/privacy-policy/",
+        "url": "https://play.google.com/store/apps/details?id=com.mobilexsoft.ezanvakti&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 1,
+          "collectedDataCount": 0,
+          "sharedTypes": [
+            "Konum"
+          ],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 437447439,
+        "bundleId": "com.drmelih.ezanvakti",
+        "title": "Azan Time Pro: Holy Quran",
+        "score": 4.73758,
+        "ratings": 491372,
+        "version": "9.9.23",
+        "url": "https://apps.apple.com/tr/app/azan-time-pro-holy-quran/id437447439?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.mobilexsoft.ezanvakti/latest/",
+        "version": "of",
+        "trackers": 13,
+        "permissions": 42,
+        "trackerNames": [
+          "Amazon Advertisement",
+          "AppLovin (MAX and SparkLabs)",
+          "Facebook Ads",
+          "Fyber",
+          "Google AdMob",
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "Huawei Mobile Services (HMS) Core",
+          "IAB Open Measurement",
+          "Inmobi",
+          "Mintegral",
+          "Pangle",
+          "Unity3d Ads"
+        ]
+      },
+      "scrapedReviewsCount": 3000
+    },
+    {
+      "id": "ediyanet",
+      "group": "TR-1",
+      "depth": "Derin",
+      "appId": "tr.gov.diyanet.mobileapp.dib",
+      "iosTerm": "e-Diyanet",
+      "reviewCount": 3000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "e-Diyanet",
+        "developer": "T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı",
+        "installs": "1.000.000+",
+        "minInstalls": 1000000,
+        "score": 4.2197804,
+        "ratings": 10846,
+        "reviewsCount": 6587,
+        "updated": "2026-11-10",
+        "version": "2.0.0",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://mobil.diyanet.gov.tr/mobile/play_store/sozlesme.html",
+        "url": "https://play.google.com/store/apps/details?id=tr.gov.diyanet.mobileapp.dib&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 0,
+          "sharedTypes": [],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 6745179920,
+        "bundleId": "tr.gov.diyanet.mobileapp.dib",
+        "title": "e-Diyanet",
+        "score": 3.43199,
+        "ratings": 2676,
+        "version": "2.0.0",
+        "url": "https://apps.apple.com/tr/app/e-diyanet/id6745179920?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/tr.gov.diyanet.mobileapp.dib/latest/",
+        "version": "of",
+        "trackers": 0,
+        "permissions": 26,
+        "trackerNames": []
+      },
+      "scrapedReviewsCount": 3000
+    },
+    {
+      "id": "diyanetbg",
+      "group": "TR-1",
+      "depth": "Orta",
+      "appId": "com.ezanvaktiproapp",
+      "iosTerm": "Diyanet Namaz Vakitleri",
+      "reviewCount": 500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Diyanet: Namaz Vakitleri",
+        "developer": "BG Works",
+        "installs": "5.000+",
+        "minInstalls": 5000,
+        "score": 4.83,
+        "ratings": 245,
+        "reviewsCount": 19,
+        "updated": "2026-11-03",
+        "version": "2.3.3",
+        "adSupported": false,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://ezanvakitleri.org/privacy",
+        "url": "https://play.google.com/store/apps/details?id=com.ezanvaktiproapp&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 2,
+          "collectedDataCount": 10,
+          "sharedTypes": [
+            "Konum",
+            "Konum"
+          ],
+          "collectedTypes": [
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Kişisel bilgiler",
+            "Konum",
+            "Konum",
+            "Cihaz veya diğer kimlikler",
+            "Fotoğraflar ve videolar"
+          ]
+        }
+      },
+      "ios": {
+        "id": 6745179920,
+        "bundleId": "tr.gov.diyanet.mobileapp.dib",
+        "title": "e-Diyanet",
+        "score": 3.43199,
+        "ratings": 2676,
+        "version": "2.0.0",
+        "url": "https://apps.apple.com/tr/app/e-diyanet/id6745179920?uo=4"
+      },
+      "exodus": {
+        "status": "HTTP_404",
+        "trackers": null,
+        "permissions": null,
+        "trackerNames": [],
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/search/com.ezanvaktiproapp/"
+      },
+      "scrapedReviewsCount": 18
+    },
+    {
+      "id": "namazvaktipro-ravza",
+      "group": "TR-1",
+      "depth": "Derin",
+      "appId": "com.ravzasoft.yilliknamazvaktiturkiye",
+      "iosTerm": "Namaz Vakti Pro",
+      "reviewCount": 1500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Namaz Vakti Pro: Ezan ve Kıble",
+        "developer": "RavzaSoft",
+        "installs": "100.000+",
+        "minInstalls": 100000,
+        "score": 4.527586,
+        "ratings": 5129,
+        "reviewsCount": 1559,
+        "updated": "2026-12-05",
+        "version": "VARY",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://namazvaktipro-ios.firebaseapp.com/privacy_policy.html",
+        "url": "https://play.google.com/store/apps/details?id=com.ravzasoft.yilliknamazvaktiturkiye&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 4,
+          "collectedDataCount": 5,
+          "sharedTypes": [
+            "Uygulama bilgileri ve performansı",
+            "Konum",
+            "Cihaz veya diğer kimlikler",
+            "Uygulama etkinliği"
+          ],
+          "collectedTypes": [
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Konum",
+            "Cihaz veya diğer kimlikler",
+            "Uygulama etkinliği"
+          ]
+        }
+      },
+      "ios": {
+        "id": 437447439,
+        "bundleId": "com.drmelih.ezanvakti",
+        "title": "Azan Time Pro: Holy Quran",
+        "score": 4.73758,
+        "ratings": 491372,
+        "version": "9.9.23",
+        "url": "https://apps.apple.com/tr/app/azan-time-pro-holy-quran/id437447439?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.ravzasoft.yilliknamazvaktiturkiye/latest/",
+        "version": "of",
+        "trackers": 3,
+        "permissions": 21,
+        "trackerNames": [
+          "Google AdMob",
+          "Google CrashLytics",
+          "Google Firebase Analytics"
+        ]
+      },
+      "scrapedReviewsCount": 1500
+    },
+    {
+      "id": "namazalarmkible",
+      "group": "TR-1",
+      "depth": "Derin",
+      "appId": "com.simsekburak.android.namazvakitleri",
+      "iosTerm": "Namaz Vakitleri Alarm Kıble",
+      "reviewCount": 3000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Namaz Vakitleri: Alarm & Kıble",
+        "developer": "NvApps Ltd",
+        "installs": "5.000.000+",
+        "minInstalls": 5000000,
+        "score": 4.4121904,
+        "ratings": 133604,
+        "reviewsCount": 20112,
+        "updated": "2026-10-15",
+        "version": "6.25.923",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://www.namazvakitleri.com.tr/android-privacy-policy-en",
+        "url": "https://play.google.com/store/apps/details?id=com.simsekburak.android.namazvakitleri&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 6,
+          "sharedTypes": [],
+          "collectedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Konum",
+            "Uygulama etkinliği"
+          ]
+        }
+      },
+      "ios": {
+        "id": 6759264788,
+        "bundleId": "com.serapyilmaz.NamazVakitleriApp",
+        "title": "Namaz Vakitleri Alarm Kıble",
+        "score": 5,
+        "ratings": 4,
+        "version": "1.1",
+        "url": "https://apps.apple.com/tr/app/namaz-vakitleri-alarm-k%C4%B1ble/id6759264788?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.simsekburak.android.namazvakitleri/latest/",
+        "version": "of",
+        "trackers": 6,
+        "permissions": 27,
+        "trackerNames": [
+          "Facebook Ads",
+          "Google AdMob",
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "IAB Open Measurement",
+          "Pangle"
+        ]
+      },
+      "scrapedReviewsCount": 3000
+    },
+    {
+      "id": "ayetonline",
+      "group": "TR-1",
+      "depth": "Orta",
+      "appId": "com.glmtr.ayetonline",
+      "iosTerm": "Ayet Online",
+      "reviewCount": 500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Ayet Online – Kilit Ekranı",
+        "developer": "Orbit Studios Technology",
+        "installs": "100.000+",
+        "minInstalls": 100000,
+        "score": 4.363229,
+        "ratings": 4579,
+        "reviewsCount": 486,
+        "updated": "2026-09-29",
+        "version": "1.3.4",
+        "adSupported": false,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://www.ayet.online/gizlilik-politikamiz",
+        "url": "https://play.google.com/store/apps/details?id=com.glmtr.ayetonline&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 0,
+          "sharedTypes": [],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 6748527074,
+        "bundleId": "com.glmtr.ayetonline",
+        "title": "Ayat Online: Hourly Widgets",
+        "score": 4.50668,
+        "ratings": 1573,
+        "version": "1.3.4",
+        "url": "https://apps.apple.com/tr/app/ayat-online-hourly-widgets/id6748527074?uo=4"
+      },
+      "exodus": {
+        "status": "HTTP_404",
+        "trackers": null,
+        "permissions": null,
+        "trackerNames": [],
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/search/com.glmtr.ayetonline/"
+      },
+      "scrapedReviewsCount": 484
+    },
+    {
+      "id": "muslimpro",
+      "group": "Global-2",
+      "depth": "Derin",
+      "appId": "com.bitsmedia.android.muslimpro",
+      "iosTerm": "Muslim Pro",
+      "reviewCount": 3000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Muslim Pro: Namaz Saat, Ezan",
+        "developer": "Bitsmedia",
+        "installs": "100.000.000+",
+        "minInstalls": 100000000,
+        "score": 4.004,
+        "ratings": 1917342,
+        "reviewsCount": 5011,
+        "updated": "2026-12-04",
+        "version": "VARY",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://support.muslimpro.com/hc/en-us/articles/203485970",
+        "url": "https://play.google.com/store/apps/details?id=com.bitsmedia.android.muslimpro&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 14,
+          "collectedDataCount": 14,
+          "sharedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Mesajlar",
+            "Uygulama bilgileri ve performansı",
+            "Finansal bilgiler",
+            "Fotoğraflar ve videolar",
+            "Konum",
+            "Konum",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler"
+          ],
+          "collectedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Mesajlar",
+            "Uygulama bilgileri ve performansı",
+            "Finansal bilgiler",
+            "Fotoğraflar ve videolar",
+            "Konum",
+            "Konum",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler"
+          ]
+        }
+      },
+      "ios": {
+        "id": 388389451,
+        "bundleId": "com.bitsmedia.muslimpro",
+        "title": "Muslim Pro: Quran, Azan, Dua",
+        "score": 4.62791,
+        "ratings": 10433,
+        "version": "17.12",
+        "url": "https://apps.apple.com/tr/app/muslim-pro-quran-azan-dua/id388389451?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.bitsmedia.android.muslimpro/latest/",
+        "version": "of",
+        "trackers": 14,
+        "permissions": 55,
+        "trackerNames": [
+          "Amazon Advertisement",
+          "AppLovin (MAX and SparkLabs)",
+          "ChartBoost",
+          "Facebook Ads",
+          "Facebook Analytics",
+          "Facebook Login",
+          "Google AdMob",
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "IAB Open Measurement",
+          "ironSource",
+          "Pangle",
+          "PubNative",
+          "Unity3d Ads"
+        ]
+      },
+      "scrapedReviewsCount": 3000
+    },
+    {
+      "id": "athan",
+      "group": "Global-2",
+      "depth": "Orta",
+      "appId": "com.athan",
+      "iosTerm": "Athan IslamicFinder",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Athan: Namaz Vakitleri, Kur'an",
+        "developer": "IslamicFinder.org",
+        "installs": "10.000.000+",
+        "minInstalls": 10000000,
+        "score": 4.410959,
+        "ratings": 334795,
+        "reviewsCount": 745,
+        "updated": "2026-11-30",
+        "version": "11.0.9",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://www.islamicfinder.org/privacypolicy/athan/",
+        "url": "https://play.google.com/store/apps/details?id=com.athan&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 2,
+          "sharedTypes": [],
+          "collectedTypes": [
+            "Uygulama bilgileri ve performansı",
+            "Kişisel bilgiler"
+          ]
+        }
+      },
+      "ios": {
+        "id": 388389451,
+        "bundleId": "com.bitsmedia.muslimpro",
+        "title": "Muslim Pro: Quran, Azan, Dua",
+        "score": 4.62791,
+        "ratings": 10433,
+        "version": "17.12",
+        "url": "https://apps.apple.com/tr/app/muslim-pro-quran-azan-dua/id388389451?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.athan/latest/",
+        "version": "of",
+        "trackers": 13,
+        "permissions": 35,
+        "trackerNames": [
+          "ACRA",
+          "ChartBoost",
+          "Facebook Ads",
+          "Facebook Analytics",
+          "Facebook Login",
+          "Facebook Share",
+          "Flurry",
+          "Google AdMob",
+          "Google Analytics",
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "Google Tag Manager",
+          "OpenTelemetry (OpenCensus, OpenTracing)"
+        ]
+      },
+      "scrapedReviewsCount": 218
+    },
+    {
+      "id": "pillars",
+      "group": "Global-2",
+      "depth": "Derin",
+      "appId": "com.pillars.pillars",
+      "iosTerm": "Pillars Prayer Times",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Pillars: Namaz Vakitleri",
+        "developer": "Pillars",
+        "installs": "500.000+",
+        "minInstalls": 500000,
+        "score": 4.62,
+        "ratings": 7713,
+        "reviewsCount": 35,
+        "updated": "2026-12-04",
+        "version": "3.0.15",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://www.thepillarsapp.com/privacy",
+        "url": "https://play.google.com/store/apps/details?id=com.pillars.pillars&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 1,
+          "collectedDataCount": 0,
+          "sharedTypes": [
+            "Cihaz veya diğer kimlikler"
+          ],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 1559086853,
+        "bundleId": "com.MuslimPlus.MuslimPlus",
+        "title": "Pillars: Prayer Times & Qibla",
+        "score": 4.54074,
+        "ratings": 135,
+        "version": "3.3.28",
+        "url": "https://apps.apple.com/tr/app/pillars-prayer-times-qibla/id1559086853?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.pillars.pillars/latest/",
+        "version": "of",
+        "trackers": 1,
+        "permissions": 19,
+        "trackerNames": [
+          "Sentry"
+        ]
+      },
+      "scrapedReviewsCount": 22
+    },
+    {
+      "id": "mawaqit",
+      "group": "Global-2",
+      "depth": "Orta",
+      "appId": "com.kanout.mawaqit",
+      "iosTerm": "MAWAQIT",
+      "reviewCount": 500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "MAWAQIT: Prière, Coran, Adhan",
+        "developer": "MAWAQIT",
+        "installs": "5.000.000+",
+        "minInstalls": 5000000,
+        "score": 4.78,
+        "ratings": 176190,
+        "reviewsCount": 368,
+        "updated": "2026-09-24",
+        "version": "VARY",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://mawaqit.net/en/legal-notice",
+        "url": "https://play.google.com/store/apps/details?id=com.kanout.mawaqit&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 2,
+          "collectedDataCount": 1,
+          "sharedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Finansal bilgiler"
+          ],
+          "collectedTypes": [
+            "Cihaz veya diğer kimlikler"
+          ]
+        }
+      },
+      "ios": {
+        "id": 1460522683,
+        "bundleId": "com.kanout.mawaqit",
+        "title": "MAWAQIT - Prayer times, mosque",
+        "score": 4.81226,
+        "ratings": 522,
+        "version": "4.3.0",
+        "url": "https://apps.apple.com/tr/app/mawaqit-prayer-times-mosque/id1460522683?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.kanout.mawaqit/latest/",
+        "version": "of",
+        "trackers": 2,
+        "permissions": 35,
+        "trackerNames": [
+          "Google Firebase Analytics",
+          "Sentry"
+        ]
+      },
+      "scrapedReviewsCount": 136
+    },
+    {
+      "id": "islamveihsan",
+      "group": "TR-Reklamsız",
+      "depth": "Orta",
+      "appId": "com.erkammedya.namazvakti",
+      "iosTerm": "Namaz Vakti islamveihsan",
+      "reviewCount": 500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Namaz Vakti (islamveihsan)",
+        "developer": "Erkam Medya",
+        "installs": "10.000+",
+        "minInstalls": 10000,
+        "score": 4.8146067,
+        "ratings": 1929,
+        "reviewsCount": 265,
+        "updated": "2026-09-16",
+        "version": "2.3",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://www.islamveihsan.com/sayfa/gizlilik-politikasi",
+        "url": "https://play.google.com/store/apps/details?id=com.erkammedya.namazvakti&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 0,
+          "sharedTypes": [],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 6759315180,
+        "bundleId": "com.erkammedya.NamazVakti",
+        "title": "Namaz Vakti (islamveihsan)",
+        "score": 4.76231,
+        "ratings": 467,
+        "version": "2.1",
+        "url": "https://apps.apple.com/tr/app/namaz-vakti-islamveihsan/id6759315180?uo=4"
+      },
+      "exodus": {
+        "status": "HTTP_404",
+        "trackers": null,
+        "permissions": null,
+        "trackerNames": [],
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/search/com.erkammedya.namazvakti/"
+      },
+      "scrapedReviewsCount": 262
+    },
+    {
+      "id": "vakitlerim",
+      "group": "TR-Reklamsız",
+      "depth": "Orta",
+      "appId": "com.nevmara.vakitler",
+      "iosTerm": "Namaz Vakitleri Nevmara",
+      "reviewCount": 500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Namaz Vakitleri",
+        "developer": "Nevmara",
+        "installs": "10.000+",
+        "minInstalls": 10000,
+        "score": 4.607843,
+        "ratings": 533,
+        "reviewsCount": 106,
+        "updated": "2026-11-28",
+        "version": "VARY",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://nevmara.github.io/#privacy",
+        "url": "https://play.google.com/store/apps/details?id=com.nevmara.vakitler&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 0,
+          "sharedTypes": [],
+          "collectedTypes": []
+        }
+      },
+      "ios": null,
+      "exodus": {
+        "status": "HTTP_404",
+        "trackers": null,
+        "permissions": null,
+        "trackerNames": [],
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/search/com.nevmara.vakitler/"
+      },
+      "scrapedReviewsCount": 105
+    },
+    {
+      "id": "ezan360",
+      "group": "TR-Aday",
+      "depth": "Orta",
+      "appId": "com.ezanvakti.namazvakitleri",
+      "iosTerm": "Ezan360",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Ezan360 - Ezan Vakti",
+        "developer": "Ezan Vakitleri",
+        "installs": "1.000.000+",
+        "minInstalls": 1000000,
+        "score": 4.6897593,
+        "ratings": 61460,
+        "reviewsCount": 3993,
+        "updated": "2026-11-30",
+        "version": "6.4.0",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://ezan360.com/privacy",
+        "url": "https://play.google.com/store/apps/details?id=com.ezanvakti.namazvakitleri&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 4,
+          "collectedDataCount": 0,
+          "sharedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama etkinliği"
+          ],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 6758063488,
+        "bundleId": "com.ezanvakti.ezan360",
+        "title": "Ezan Vakti - Ezan360",
+        "score": 4.57087,
+        "ratings": 254,
+        "version": "1.8",
+        "url": "https://apps.apple.com/tr/app/ezan-vakti-ezan360/id6758063488?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.ezanvakti.namazvakitleri/latest/",
+        "version": "of",
+        "trackers": 28,
+        "permissions": 53,
+        "trackerNames": [
+          "Amazon Advertisement",
+          "AppLovin (MAX and SparkLabs)",
+          "Appodeal Stack",
+          "BidMachine",
+          "ChartBoost",
+          "Facebook Ads",
+          "Fyber",
+          "Google AdMob",
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "Huawei Mobile Services (HMS) Core",
+          "HyprMX",
+          "IAB Open Measurement",
+          "Inmobi",
+          "ironSource",
+          "maio by i-mobile",
+          "Mintegral",
+          "myTarget",
+          "Ogury Presage",
+          "OneSignal",
+          "Pangle",
+          "PubNative",
+          "Smaato",
+          "SuperAwesome",
+          "Tapjoy",
+          "Unity3d Ads",
+          "Vungle",
+          "Yandex Ad"
+        ]
+      },
+      "scrapedReviewsCount": 1000
+    },
+    {
+      "id": "islamvakti",
+      "group": "TR-Aday",
+      "depth": "Orta",
+      "appId": "com.alikesebi.islamvakti",
+      "iosTerm": "İslam Vakti",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "İslam Vakti - Namaz Vakitleri",
+        "developer": "Codeida",
+        "installs": "1.000.000+",
+        "minInstalls": 1000000,
+        "score": 4.5511775,
+        "ratings": 34055,
+        "reviewsCount": 2207,
+        "updated": "2026-02-24",
+        "version": "1.6.3",
+        "adSupported": true,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "http://www.codeida.com/privacy/islamvakti.html",
+        "url": "https://play.google.com/store/apps/details?id=com.alikesebi.islamvakti&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 5,
+          "collectedDataCount": 0,
+          "sharedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama etkinliği",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı"
+          ],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 951344270,
+        "bundleId": "com.alikesebi.dunyanamaz",
+        "title": "İslam Vakti - Ezan Vakitleri",
+        "score": 4.69927,
+        "ratings": 19579,
+        "version": "2.4.9",
+        "url": "https://apps.apple.com/tr/app/i-slam-vakti-ezan-vakitleri/id951344270?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.alikesebi.islamvakti/latest/",
+        "version": "of",
+        "trackers": 6,
+        "permissions": 43,
+        "trackerNames": [
+          "Facebook Ads",
+          "Google AdMob",
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "IAB Open Measurement",
+          "Pangle"
+        ]
+      },
+      "scrapedReviewsCount": 1000
+    },
+    {
+      "id": "ufukmarmara",
+      "group": "TR-Aday",
+      "depth": "Orta",
+      "appId": "com.ufukmarmara.ezan",
+      "iosTerm": "Ezan Alarmı",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Ezan ALARMI",
+        "developer": "Ufuk MARMARA",
+        "installs": "1.000.000+",
+        "minInstalls": 1000000,
+        "score": 4.6450047,
+        "ratings": 43956,
+        "reviewsCount": 15053,
+        "updated": "2026-12-05",
+        "version": "VARY",
+        "adSupported": true,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "http://www.UfukMarmara.com/gizlilikpolitikasi.php?id=EzanALARMI",
+        "url": "https://play.google.com/store/apps/details?id=com.ufukmarmara.ezan&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 3,
+          "sharedTypes": [],
+          "collectedTypes": [
+            "Kişisel bilgiler",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler"
+          ]
+        }
+      },
+      "ios": {
+        "id": 428747288,
+        "bundleId": "com.web-tr.Ezan",
+        "title": "Ezan ALARMI",
+        "score": 4.77364,
+        "ratings": 2951,
+        "version": "8.6.5",
+        "url": "https://apps.apple.com/tr/app/ezan-alarmi/id428747288?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.ufukmarmara.ezan/latest/",
+        "version": "of",
+        "trackers": 2,
+        "permissions": 13,
+        "trackerNames": [
+          "Google AdMob",
+          "Google Firebase Analytics"
+        ]
+      },
+      "scrapedReviewsCount": 1000
+    },
+    {
+      "id": "greentech",
+      "group": "Kuran-1",
+      "depth": "Derin",
+      "appId": "com.greentech.quran",
+      "iosTerm": "Al Quran Tafsir by Word",
+      "reviewCount": 1500,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Kur’an (Tefsir ve kelime)",
+        "developer": "Greentech Apps Foundation",
+        "installs": "10.000.000+",
+        "minInstalls": 10000000,
+        "score": 4.9096775,
+        "ratings": 406485,
+        "reviewsCount": 1350,
+        "updated": "2026-11-29",
+        "version": "1.35.13",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://gtaf.org/privacy-policy",
+        "url": "https://play.google.com/store/apps/details?id=com.greentech.quran&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 8,
+          "sharedTypes": [],
+          "collectedTypes": [
+            "Kişisel bilgiler",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler",
+            "Uygulama etkinliği",
+            "Cihaz veya diğer kimlikler",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı"
+          ]
+        }
+      },
+      "ios": {
+        "id": 1437038111,
+        "bundleId": "com.greentechapps.quran",
+        "title": "Al Quran: Tafsir & by Word",
+        "score": 4.73718,
+        "ratings": 468,
+        "version": "1.16.16",
+        "url": "https://apps.apple.com/tr/app/al-quran-tafsir-by-word/id1437038111?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.greentech.quran/latest/",
+        "version": "of",
+        "trackers": 2,
+        "permissions": 18,
+        "trackerNames": [
+          "Google CrashLytics",
+          "Google Firebase Analytics"
+        ]
+      },
+      "scrapedReviewsCount": 851
+    },
+    {
+      "id": "qurancom",
+      "group": "Kuran-1",
+      "depth": "Orta",
+      "appId": "com.quran.labs.androidquran",
+      "iosTerm": "Quran by Quran.com",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Quran for Android - Quran.com",
+        "developer": "quran.com",
+        "installs": "50.000.000+",
+        "minInstalls": 50000000,
+        "score": 4.7118225,
+        "ratings": 615410,
+        "reviewsCount": 2830,
+        "updated": "2026-10-25",
+        "version": "VARY",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "http://android.quran.com/privacy.html",
+        "url": "https://play.google.com/store/apps/details?id=com.quran.labs.androidquran&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 6,
+          "sharedTypes": [],
+          "collectedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı"
+          ]
+        }
+      },
+      "ios": {
+        "id": 1118663303,
+        "bundleId": "com.quran.ios",
+        "title": "Quran - by Quran.com - قرآن",
+        "score": 4.85913,
+        "ratings": 1292,
+        "version": "3.1.0",
+        "url": "https://apps.apple.com/tr/app/quran-by-quran-com-%D9%82%D8%B1%D8%A2%D9%86/id1118663303?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.quran.labs.androidquran/latest/",
+        "version": "of",
+        "trackers": 2,
+        "permissions": 11,
+        "trackerNames": [
+          "Google CrashLytics",
+          "Google Firebase Analytics"
+        ]
+      },
+      "scrapedReviewsCount": 996
+    },
+    {
+      "id": "hayrat",
+      "group": "Kuran-1",
+      "depth": "Derin",
+      "appId": "com.hayteknoloji.hayrat.mkuran",
+      "iosTerm": "Hayrat Kuran",
+      "reviewCount": 3000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Kuran",
+        "developer": "Hayrat Neşriyat",
+        "installs": "1.000.000+",
+        "minInstalls": 1000000,
+        "score": 4.512521,
+        "ratings": 15694,
+        "reviewsCount": 5920,
+        "updated": "2026-11-20",
+        "version": "7.2.11",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "https://firebasestorage.googleapis.com/v0/b/haayrat-quran.appspot.com/o/privacy_policy_kuran_tr.html?alt=media&token=fc0bdeed-95a8-4665-9ac9-7d4c9ad43f40",
+        "url": "https://play.google.com/store/apps/details?id=com.hayteknoloji.hayrat.mkuran&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 0,
+          "sharedTypes": [],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 359590159,
+        "bundleId": "com.domainname.hayrat",
+        "title": "Kur'an",
+        "score": 4.82653,
+        "ratings": 20143,
+        "version": "7.2.11",
+        "url": "https://apps.apple.com/tr/app/kuran/id359590159?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.hayteknoloji.hayrat.mkuran/latest/",
+        "version": "of",
+        "trackers": 3,
+        "permissions": 10,
+        "trackerNames": [
+          "Google CrashLytics",
+          "Google Firebase Analytics",
+          "Sentry"
+        ]
+      },
+      "scrapedReviewsCount": 3000
+    },
+    {
+      "id": "hasenat",
+      "group": "Kuran-1",
+      "depth": "Orta",
+      "appId": "net.hasenat.android.hatim",
+      "iosTerm": "Hasenat Kuran",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Hasenat Kuran Hatim",
+        "developer": "Hasenat Net",
+        "installs": "500.000+",
+        "minInstalls": 500000,
+        "score": 4.6292515,
+        "ratings": 8347,
+        "reviewsCount": 3630,
+        "updated": "2026-02-25",
+        "version": "2.1.6",
+        "adSupported": false,
+        "offersIAP": false,
+        "free": true,
+        "privacyPolicy": "http://www.hasenat.net/privacy_policy.html",
+        "url": "https://play.google.com/store/apps/details?id=net.hasenat.android.hatim&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 0,
+          "sharedTypes": [],
+          "collectedTypes": []
+        }
+      },
+      "ios": {
+        "id": 415100665,
+        "bundleId": "com.ufukmarmara.Hasenat",
+        "title": "Hasenat Kur'an Araştırma",
+        "score": 4.10145,
+        "ratings": 138,
+        "version": "5.08",
+        "url": "https://apps.apple.com/tr/app/hasenat-kuran-ara%C5%9Ft%C4%B1rma/id415100665?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/net.hasenat.android.hatim/latest/",
+        "version": "of",
+        "trackers": 0,
+        "permissions": 5,
+        "trackerNames": []
+      },
+      "scrapedReviewsCount": 1000
+    },
+    {
+      "id": "tarteel",
+      "group": "Kuran-1",
+      "depth": "Orta",
+      "appId": "com.mmmoussa.iqra",
+      "iosTerm": "Tarteel Quran",
+      "reviewCount": 1000,
+      "accessedAt": "2026-12-06",
+      "play": {
+        "title": "Tarteel: Kuran Ezberle (AI)",
+        "developer": "Tarteel Inc.",
+        "installs": "10.000.000+",
+        "minInstalls": 10000000,
+        "score": 4.659155,
+        "ratings": 126022,
+        "reviewsCount": 1418,
+        "updated": "2026-12-05",
+        "version": "5.83.6",
+        "adSupported": false,
+        "offersIAP": true,
+        "free": true,
+        "privacyPolicy": "https://www.tarteel.ai/privacy",
+        "url": "https://play.google.com/store/apps/details?id=com.mmmoussa.iqra&hl=tr&gl=tr",
+        "dataSafetySummary": {
+          "sharedDataCount": 0,
+          "collectedDataCount": 12,
+          "sharedTypes": [],
+          "collectedTypes": [
+            "Cihaz veya diğer kimlikler",
+            "Uygulama bilgileri ve performansı",
+            "Uygulama bilgileri ve performansı",
+            "Ses",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Uygulama etkinliği",
+            "Finansal bilgiler",
+            "Kişisel bilgiler",
+            "Kişisel bilgiler",
+            "Mesajlar"
+          ]
+        }
+      },
+      "ios": {
+        "id": 1391009396,
+        "bundleId": "com.iqraapp.Iqra",
+        "title": "Tarteel: AI Quran Memorisation",
+        "score": 4.59441,
+        "ratings": 858,
+        "version": "5.83.6",
+        "url": "https://apps.apple.com/tr/app/tarteel-ai-quran-memorisation/id1391009396?uo=4"
+      },
+      "exodus": {
+        "status": "FOUND",
+        "url": "https://reports.exodus-privacy.eu.org/en/reports/com.mmmoussa.iqra/latest/",
+        "version": "of",
+        "trackers": 2,
+        "permissions": 23,
+        "trackerNames": [
+          "MixPanel",
+          "Sentry"
+        ]
+      },
+      "scrapedReviewsCount": 399
+    }
+  ]
+}

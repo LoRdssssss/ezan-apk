@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ezan Alarm Spike</string>
+    <string name="channel_alarm_name">Ezan Alarmları</string>
+    <string name="channel_alarm_desc">Zamanlanmış vakit alarmları ve sesli uyarı</string>
+    <string name="action_stop">Durdur</string>
+    <string name="slot_label_fmt">%1$s: </string>
+    <string name="btn_save_schedule">5 Vakti Kaydet ve Planla (setAlarmClock)</string>
+    <string name="btn_quick_test">10 Saniye Sonraya Test Alarmı Kur</string>
+    <string name="btn_stop_alarm">Çalan Alarmı Durdur</string>
+    <string name="btn_exact_alarm_perm">Kesin Alarm İznini Aç</string>
+    <string name="btn_oem_battery">Marka Pil / Autostart Ayarını Aç</string>
+    <string name="btn_refresh_log">Günlüğü Yenile</string>
+    <string name="log_section_fmt">\n--- Son Alarm Günlüğü ---\n%1$s</string>
+</resources>
